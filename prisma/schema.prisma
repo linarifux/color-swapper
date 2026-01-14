@@ -39,5 +39,6 @@ model ColorVariant {
   productId    String
   targetColor  String   // e.g. "red"
   imageUrl     String   // Cloudinary URL
+  variantId    String
   createdAt    DateTime @default(now())
 }
